@@ -22,7 +22,7 @@ public class CommandsTest {
             WebElement inputField = wait.until(ExpectedConditions.elementToBeClickable(By.xpath("//input[@type='text']")));
             System.out.println("შეყვანის ველი გააქტიურდა და ტექსტი ჩანს");
 
-            WebElement disableButton = wait.until(ExpectedConditions.textToBePresentInElement(enableButton, "Disable"));
+            wait.until(ExpectedConditions.textToBePresentInElement(enableButton, "Disable"));
             System.out.println("ღილაკის ტექსტი წარმატებით შეიცვალა");
 
             inputField.sendKeys("Bootcamp");
